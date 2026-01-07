@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        #nav {
+            display: flex;
+            justify-content: space-around;
+            background-color: lavender;
+            padding-top: 1.1rem;
+            padding-bottom: 0.5rem;
+
+        }
+        #nav a{
+            text-decoration: none;
+            background-color: gainsboro;
+            border-radius: 20px;
+            padding: 8px;
+        }
+        .about_text {
+            display: inline-block;
+        }
+
+        #about {
+            text-align: center;
+        }
+
+        #about img {
+            height: 200px;
+            float: right;
+        }
+
+        #feat {
+            display: flex;
+            justify-content: space-around;
+
+        }
+        #feature h2{
+            text-align: center;
+        }
+        .feat {
+            height: 20 rem;
+            width: 27vw;
+            text-align: center;
+            background-color: rgb(255, 255, 163);
+            padding: 1rem;
+            border-radius: 10px;
+            border: 2px solid rgba(150, 152, 97, 0.505);
+
+        }
+
+        .feat img {
+            height: 100px;
+        }
+        #price {
+            display: flex;
+            justify-content: space-around;
+        }
+        #pricing h2{
+text-align: center;
+        }
+        .price {
+            height: 20 rem;
+            width: 27vw;
+            text-align: center;
+            background-color: rgba(127, 255, 212, 0.5);
+            padding: 1rem;
+            border-radius: 10px;
+            border: 2px solid rgba(90, 135, 117, 0.475);
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <nav>
+            <div id="nav">
+                <a href="#about">About</a>
+                <a href="#feature">Features</a>
+                <a href="#pricing">Pricing</a>
+            </div>
+        </nav>
+        <br><br><br>
+        <section id="about">
+            <div class="about_text">
+                <h1>Fusion AI</h1><br>
+                <h4>All your work, all in one place</h4><br>
+                <p>Bring people and AI together to plan, track, and deliver work faster.</p>
+            </div>
+
+            <img src="./home.webp" alt="">
+        </section>
+
+<br><br><br>
+<br><br><br>
+
+
+        <section id="feature">
+            <h2>Features</h2>
+<br><br>
+            <div id="feat">
+                <div class="feat"> <img src="./camp.webp" alt=""><br>
+                    <h4>Campaign Management</h4><br>
+                    <p>Plan, track and complete all your campaigns in one place.</p>
+                </div>
+                <div class="feat"> <img src="./produce.webp" alt=""><br>
+                    <h4>Creative Production</h4><br>
+                    <p>Accelarate creative work by automating workflows from start to end.</p>
+                </div>
+                <div class="feat"> <img src="./launch.webp" alt=""><br>
+                    <h4>Product Launches</h4><br>
+                    <p>Coordinate teams, tasks and timelines to keep each launch on schedule.</p>
+                </div>
+            </div>
+
+        </section>
+        <br><br><br>
+        <section id="pricing">
+
+            <h2>Pricing Plans</h2>
+<br><br>
+            <div id="price">
+                <div class="price">
+                    <h3>Personal</h3><br>
+                    <h4>US $0</h4><br>
+                    <p>For one or two people managing personal projects.</p>
+                </div>
+                <div class="price">
+                    <h3>Work Starter</h3><br>
+                    <h4>US $9,99</h4><br>
+                    <p>For teams that need to track their projects' progress and hit deadlines.</p>
+                </div>
+                <div class="price">
+                    <h3>Advanced</h3><br>
+                    <h4>US $19,90</h4><br>
+                    <p>For companies that need to manage a portfolio of work and goals across
+                        departments.</p>
+                </div>
+            </div>
+
+        </section>
+        <br><br><br>
+        <footer>
+            © 2026 Fusion_AI, Inc.
+        </footer>
+    </div>
+    <br>
+</body>
+
+</html>
